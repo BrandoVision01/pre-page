@@ -5,7 +5,7 @@
 
 function redirectToSite() {
     // URL de destino - MODIFIQUE AQUI COM SEU LINK
-    const targetUrl = 'https://meusite.com';
+    const targetUrl = 'https://safe-choice.site/01/';
     
     // Redireciona para a URL
     window.location.href = targetUrl;
